@@ -1,7 +1,7 @@
 {
   "name": "fund-tracker",
   "version": "1.0.0",
-  "description": "Nigeria School Funds Tracker",
+  "description": "Nigeria School Funds Trackers",
   "main": "index.html",
   "scripts": {
     "build": "echo 'Nothing to build'"
